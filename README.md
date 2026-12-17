@@ -1,27 +1,23 @@
-# ChromAfrica Website
+# ChromAfrica website — advanced redesign
 
-A fresh, responsive static website for ChromAfrica Instrumentation Services.
+This branch contains the next-generation responsive corporate website for ChromAfrica Instrumentation Services.
 
-## Run locally in VS Code
+## Preview locally
+Open this folder in VS Code and run `index.html` with Live Server. No build step or package installation is required.
 
-1. Extract this ZIP file.
-2. Open the `chromafrica-website` folder in VS Code.
-3. Open `index.html` in your browser, or use the VS Code **Live Server** extension.
-4. Edit `index.html`, `styles.css`, and `script.js` as needed.
+## Pages
+- `index.html` — company overview and conversion-focused homepage
+- `about.html` — company profile and working approach
+- `services.html` — service detail sections
+- `training.html` — training disciplines and enquiry path
+- `contact.html` — contact details and enquiry form
 
-No build tools, package installation, or framework are required.
+## Before production launch
+1. Replace stock photography with approved ChromAfrica laboratory, team, training and equipment photography.
+2. Verify every service description, current partner relationship, address, phone number and email with the company.
+3. Connect the enquiry form to a real form backend/CRM and test delivery. The current form uses the visitor's email application and does not store enquiries.
+4. Add approved privacy policy, cookie notice if applicable, analytics consent and any legal/company registration details.
+5. Review accessibility, performance, metadata and search indexing after final content and images are supplied.
 
-## Publish to GitHub
-
-1. Create a new GitHub repository, for example `chromafrica-website`.
-2. Upload the contents of this folder to the repository root.
-3. In GitHub, open **Settings → Pages**.
-4. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-5. Connect your custom domain in the Pages settings and configure the DNS records with your domain provider.
-
-## Important notes before launch
-
-- The contact form currently prepares an email using the visitor's default email application. It does not store submissions. Connect a form service or backend before relying on it for enquiries.
-- The photography uses remotely hosted Unsplash images. Replace these with ChromAfrica's own laboratory, team and training photographs before launch for a more authentic brand presentation.
-- Review all service descriptions, partner names, contact details, compliance claims and pricing with ChromAfrica before publishing.
-- This starter does not include a course booking or payment system.
+## Deployment
+The redesign is isolated on `redesign/advanced-corporate`. It does not replace `main` or change any domain/DNS settings. Review the preview and merge only when approved.
